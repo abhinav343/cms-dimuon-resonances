@@ -1,7 +1,7 @@
 """CMS 2011 dimuon open data: loading, invariant-mass reconstruction and kinematics.
 
-Dataset: "Dimuon event information derived from the Run2011A data", CERN Open Data Portal,
-record 545 (DOI:10.7483/OPENDATA.CMS.LZ8U.BX8T). 100k events with two global muons
+Dataset: T. McCauley (2017), "Datasets derived from the Run2011A SingleElectron, SingleMu, DoubleElectron,
+and DoubleMu primary datasets", https://opendata.cern.ch/record/545 (CC0). 100k events with two global muons
 (or one global + one tracker muon), selected from the DoubleMu primary dataset.
 """
 from __future__ import annotations

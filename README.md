@@ -26,10 +26,11 @@ A complete, small-scale version of the statistical workflow used in LHC analyses
 | Z width (MINOS) | **2.19 ± 0.22 GeV** | 2.4955 GeV |
 | J/ψ mass resolution, both muons in the barrel vs. both in the endcaps | 22.6 ± 0.5 vs. 42.7 ± 1.1 MeV | |
 
-**Momentum scale.** All six fitted masses come out 0.04–0.18% *below* the PDG values, by many
-standard deviations. This is a coherent shift, not random scatter: it is the uncalibrated muon
-momentum scale of the 2011 reconstruction (plus some residual final-state radiation), which CMS
-corrects with exactly this kind of resonance fit. It is shown in `figures/mass_scale.png`. The relative
+**Momentum scale.** All six fitted masses come out 0.04–0.18% *below* the PDG values. The shift is
+significant for the J/ψ (6.3σ) and the Υ(1S) (5.0σ), marginal for the Z (2.3σ), and within 1.5σ for the
+other three. The common sign is what an uncalibrated muon momentum scale plus unmodelled final-state
+radiation would produce, but this analysis does not separate the two. It is shown in
+`figures/mass_scale.png`. The relative
 mass resolution grows from 1.0% at the J/ψ to 1.3% at the Z.
 
 **Search.** In the 12–60 GeV Drell–Yan continuum (45,873 events), the background is described by an exp(Chebyshev) function of order 7, chosen by AIC from orders 2–10. Scanning 230 narrow-resonance mass hypotheses, the largest excess is **2.2σ local at 14.6 GeV**. In 300 background-only pseudo-experiments a fluctuation at least this large happens 74% of the time (global p = 0.74), a trials factor of about 70, so **there is no evidence for a new resonance**. The 95% CLs upper limits are about 55 signal events at 30 GeV (1.05% of the observed Z yield), in line with expectation. The pseudo-experiments also confirm Wilks' theorem at a fixed mass: P(q₀ > 4) = 0.027 from toys against 0.023 asymptotically.
@@ -49,7 +50,7 @@ mass resolution grows from 1.0% at the J/ψ to 1.3% at the Z.
   is exp(Σ c<sub>k</sub> T<sub>k</sub>), with the Chebyshev order chosen by AIC. The signal is a Gaussian whose
   width follows the measured resolution, and the mass hypotheses are spaced by 0.6σ. The Chebyshev
   basis and the bin boundaries are precomputed and the Gaussian bin integrals are exact, so one full
-  scan takes about a second and hundreds of pseudo-experiments are affordable.
+  scan of 230 masses takes about 5 seconds on one core and hundreds of pseudo-experiments are affordable.
 * **Look-elsewhere effect.** Global p-value from the distribution of the maximum local significance in
   background-only pseudo-experiments, cross-checked with the Gross–Vitells upcrossing formula.
 * **Limits.** Asymptotic CLs with the q̃<sub>μ</sub> statistic, with expected ±1σ/±2σ bands from the Asimov
@@ -83,15 +84,16 @@ Wilks' theorem in the large-sample limit.
 
 This is open data without the official calibrations, efficiencies or luminosity, so the limits are
 quoted in signal events and relative to the observed Z yield, not as cross sections. The event
-selection (one global and one global-or-tracker muon) is fixed by the dataset. Background shapes
+selection (one global and one global-or-tracker muon) is fixed by the dataset. In the J/ψ fit the
+Crystal Ball exponent runs to its upper limit (n = 50), so the tail is effectively exponential. Background shapes
 are data-driven, and the choice of functional form is a systematic uncertainty that is not
 propagated here.
 
 ## References
 
-CMS Collaboration, *Dimuon event information derived from the Run2011A data*, CERN Open Data Portal
-(2016), doi:10.7483/OPENDATA.CMS.LZ8U.BX8T · Particle Data Group, Prog. Theor. Exp. Phys. 2024,
-083C01 · Cowan, Cranmer, Gross & Vitells, Eur. Phys. J. C 71, 1554 (2011) · Gross & Vitells,
+T. McCauley (2017), *Datasets derived from the Run2011A SingleElectron, SingleMu, DoubleElectron, and
+DoubleMu primary datasets*, CERN Open Data Portal, https://opendata.cern.ch/record/545 (CC0) · S. Navas
+et al. (Particle Data Group), Phys. Rev. D 110, 030001 (2024) · Cowan, Cranmer, Gross & Vitells, Eur. Phys. J. C 71, 1554 (2011) · Gross & Vitells,
 Eur. Phys. J. C 70, 525 (2010) · Read, J. Phys. G 28, 2693 (2002) · Oreglia, SLAC-R-236 (1980)
 (Crystal Ball) · James & Roos, Comput. Phys. Commun. 10, 343 (1975) (MINUIT)
 

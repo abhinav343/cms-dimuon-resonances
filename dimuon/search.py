@@ -3,8 +3,8 @@
 The background is exp(sum_k c_k T_k(t)) (Chebyshev polynomials in the mapped mass t in [-1, 1]);
 the signal is a Gaussian whose width follows the measured mass resolution. Everything that does
 not depend on the fit parameters (the Chebyshev basis on a fine grid, bin boundaries) is
-precomputed, so one likelihood evaluation costs ~0.1 ms and a full mass scan on a
-pseudo-experiment takes about a second. This makes toy-based look-elsewhere studies practical.
+precomputed, so one likelihood evaluation is cheap and a full mass scan on a
+pseudo-experiment (230 masses) takes about 5 seconds. This makes toy-based look-elsewhere studies practical.
 """
 from __future__ import annotations
 
